@@ -1,9 +1,16 @@
 # Voxel-CKMDataSet-by-Sionna
-The code is used for generating 3DCKM data based on sionna version 0.19.2.
+
+Generate 3D channel knowledge maps (CKMs) from Mitsuba scenes with Sionna RT 0.19.2. The batch script saves raw channel gains in dB and normalized voxel grids for each transmitter.
+
+**[中文教程 · Sionna RT 实战：从一条传播路径到三维信道知识地图](docs/SIONNA.md)**
+
+从内置场景验证首径时延，绘制信道冲激响应和覆盖图，再用 Blender 导入自定义场景，生成并检查三维体素数据。
 
 # Requirements
-A .xml file exported from Blender is you need to run the code.The detail is below.
-- Sionna v0.14  
+
+For the batch script, keep the XML file exported from Blender together with the mesh files it references.
+
+- Sionna v0.19.2  
   [https://github.com/NVlabs/sionna](https://github.com/NVlabs/sionna)
 - Blender 3  
   [https://www.blender.org/download/](https://www.blender.org/download/)
